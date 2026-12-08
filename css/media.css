@@ -1,0 +1,15 @@
+/* navBar */
+@media (max-width: 576px) {
+  nav .smart h1 {
+    font-size: 18px;
+  }
+  nav .adress,
+  nav .avatar-image {
+    width: 36px;
+    height: 36px;
+  }
+  nav .add {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
